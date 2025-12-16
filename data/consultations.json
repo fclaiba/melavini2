@@ -1,0 +1,181 @@
+[
+  {
+    "id": "cst-2024-001",
+    "name": "Mariana Pérez",
+    "email": "mariana.perez@example.com",
+    "phone": "+54 9 11 5555-1234",
+    "company": "Estudio MP Arquitectura",
+    "message": "Necesito cotización de pisos vinílicos SPC para 350 m² en torre residencial.",
+    "channel": "web",
+    "projectType": "Residencial",
+    "source": "Formulario web",
+    "status": "nuevo",
+    "priority": "alta",
+    "assignedTo": "Sin asignar",
+    "followUpDate": null,
+    "tags": ["vinilico", "obra-nueva"],
+    "createdAt": "2025-01-08T14:20:00.000Z",
+    "updatedAt": "2025-01-08T14:20:00.000Z",
+    "history": [
+      {
+        "id": "hst-001",
+        "type": "creado",
+        "note": "Consulta creada desde formulario web.",
+        "by": "Sistema",
+        "at": "2025-01-08T14:20:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "cst-2024-002",
+    "name": "Juan López",
+    "email": "juan.lopez@example.com",
+    "phone": "+54 221 423-9988",
+    "company": "Constructora Siglo XXI",
+    "message": "Buscamos deck WPC para perímetro de piscina, 120 m², instalación incluida.",
+    "channel": "whatsapp",
+    "projectType": "Comercial",
+    "source": "WhatsApp Business",
+    "status": "contactado",
+    "priority": "media",
+    "assignedTo": "Lucía Fernández",
+    "followUpDate": "2025-01-17T12:00:00.000Z",
+    "tags": ["deck", "piscina"],
+    "createdAt": "2025-01-05T10:42:00.000Z",
+    "updatedAt": "2025-01-10T09:35:00.000Z",
+    "history": [
+      {
+        "id": "hst-010",
+        "type": "creado",
+        "note": "Consulta capturada vía WhatsApp Business.",
+        "by": "Sistema",
+        "at": "2025-01-05T10:42:00.000Z"
+      },
+      {
+        "id": "hst-011",
+        "type": "estado",
+        "note": "Estado actualizado de nuevo a contactado.",
+        "by": "Lucía Fernández",
+        "at": "2025-01-06T09:00:00.000Z"
+      },
+      {
+        "id": "hst-012",
+        "type": "seguimiento",
+        "note": "Se envió propuesta económica y fotos de referencia.",
+        "by": "Lucía Fernández",
+        "at": "2025-01-10T09:35:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "cst-2024-003",
+    "name": "Carolina Díaz",
+    "email": "carolina.diaz@example.com",
+    "phone": "+54 9 11 4123-7654",
+    "company": "Loft Deco Interiors",
+    "message": "Consulta por paneles decorativos 3D para cadena de locales comerciales.",
+    "channel": "email",
+    "projectType": "Retail",
+    "source": "Newsletter",
+    "status": "en_proceso",
+    "priority": "alta",
+    "assignedTo": "Federico Guzmán",
+    "followUpDate": "2025-01-15T16:00:00.000Z",
+    "tags": ["decorativo", "cadena-locales"],
+    "createdAt": "2025-01-03T08:15:00.000Z",
+    "updatedAt": "2025-01-12T11:10:00.000Z",
+    "history": [
+      {
+        "id": "hst-020",
+        "type": "creado",
+        "note": "Consulta recibida tras envío de newsletter.",
+        "by": "Sistema",
+        "at": "2025-01-03T08:15:00.000Z"
+      },
+      {
+        "id": "hst-021",
+        "type": "estado",
+        "note": "Estado actualizado de contactado a en proceso.",
+        "by": "Federico Guzmán",
+        "at": "2025-01-08T14:45:00.000Z"
+      },
+      {
+        "id": "hst-022",
+        "type": "nota",
+        "note": "Cliente solicitó muestra física, se coordina envío.",
+        "by": "Federico Guzmán",
+        "at": "2025-01-12T11:10:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "cst-2024-004",
+    "name": "Estefanía Romero",
+    "email": "estefania.romero@example.com",
+    "phone": "+54 221 423-2211",
+    "company": "Colegio San Martín",
+    "message": "Reemplazo de pisos en gimnasio escolar con opción resistente a alto tránsito.",
+    "channel": "showroom",
+    "projectType": "Institucional",
+    "source": "Visita showroom",
+    "status": "agendado",
+    "priority": "media",
+    "assignedTo": "Carlos Medina",
+    "followUpDate": "2025-01-20T10:00:00.000Z",
+    "tags": ["institucional", "alto-transito"],
+    "createdAt": "2024-12-28T15:25:00.000Z",
+    "updatedAt": "2025-01-11T13:45:00.000Z",
+    "history": [
+      {
+        "id": "hst-030",
+        "type": "creado",
+        "note": "Consulta cargada durante visita al showroom.",
+        "by": "Carlos Medina",
+        "at": "2024-12-28T15:25:00.000Z"
+      },
+      {
+        "id": "hst-031",
+        "type": "estado",
+        "note": "Estado actualizado de en proceso a agendado.",
+        "by": "Carlos Medina",
+        "at": "2025-01-11T13:45:00.000Z"
+      }
+    ]
+  },
+  {
+    "id": "cst-2024-005",
+    "name": "Martín Herrera",
+    "email": "martin.herrera@example.com",
+    "phone": "+54 9 11 4344-1100",
+    "company": "Eventos Premium SRL",
+    "message": "Césped sintético para terraza de eventos, necesitamos instalación rápida.",
+    "channel": "referido",
+    "projectType": "Eventos",
+    "source": "Referencia cliente existente",
+    "status": "cerrado",
+    "priority": "media",
+    "assignedTo": "Lucía Fernández",
+    "followUpDate": null,
+    "tags": ["cesped", "eventos"],
+    "createdAt": "2024-12-20T12:05:00.000Z",
+    "updatedAt": "2025-01-05T18:22:00.000Z",
+    "history": [
+      {
+        "id": "hst-040",
+        "type": "creado",
+        "note": "Consulta referida por cliente Corporativo Plaza.",
+        "by": "Sistema",
+        "at": "2024-12-20T12:05:00.000Z"
+      },
+      {
+        "id": "hst-041",
+        "type": "estado",
+        "note": "Estado actualizado de agendado a cerrado.",
+        "by": "Lucía Fernández",
+        "at": "2025-01-05T18:22:00.000Z"
+      }
+    ]
+  }
+]
+
+
